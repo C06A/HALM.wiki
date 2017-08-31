@@ -1,4 +1,4 @@
-The standard GSON view extension to support HAL responses designed to work nice with Domain objects, but not with Map. Also it requires to put all elements of the HAL structure (for example "self" inside "_links" which required by HAL standard). Missing them results in invalid HAL document.
+The standard GSON view extension to support HAL responses designed to work nice with Domain objects, but not with Map. Also it requires to put all elements of the HAL structure (for example "`self`" inside "`_links`" which required by HAL standard). Missing them results in invalid HAL document.
 
 In addition to that it is impossible to debug GSON view (with or without HAL extension).
 
@@ -17,7 +17,7 @@ special format of the URLs allows automatically use whatever servlet base URL to
 
 ## Simple HAL document
 
-According to standard the simplest HAL document must include element "_links" inside it -- element "self" with at least element "href" in it. The view creating such document is:
+According to standard the simplest HAL document must include element "`_links`" inside it -- element "`self`" with at least element "`href`" in it. The view creating such document is:
 
 ```
 hal { }
