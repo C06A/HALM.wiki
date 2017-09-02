@@ -21,3 +21,5 @@ The closure may include any combination of follow:
 * [template](https://github.com/C06A/HALM/wiki/Links-and-Templates)
 * [embedded](https://github.com/C06A/HALM/wiki/Embedded)
 * [values](https://github.com/C06A/HALM/wiki/Values)
+
+Each element includes the name. All elements of the same kind with the same name are combined into collection of that type with that name.
