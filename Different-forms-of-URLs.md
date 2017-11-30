@@ -9,7 +9,7 @@ Relative URL will be prepended by the base servlet URL before include in the res
 
 Also if the first element of the path after servlet is "`/api`" it is also included into base URL. This allows to reuse the same implementation for both Web requests (without "`/api`") and API requests (with "`/api`"). The same code will create HAL with appropriate links (no "`/api`" for Web request and with "`/api`" for API requests).
 
-On the top level if empty String passed to "`hal '' {...}`" function than URL for that element will be extracted from the URL mapped to the Controller by removing base servlet URL (without "`/api`" part). This makes it a relative URL to the resource currently serving.
+On the top level if empty String passed to "`hal '' {...}`" function than URL for that element will be extracted from the requested URL by removing base servlet URL (without "`/api`" part). This makes it a relative URL to the resource currently serving.
 
 ## Absolute URL
 
