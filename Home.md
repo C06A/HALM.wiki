@@ -37,3 +37,5 @@ It will result in follow document (nice printed):
 ```
 
 Plugin provides multiple ways to define content of the HAL document. For details please check specific pages.
+
+For structure of the view definition check [Structure of the HAL view](https://github.com/C06A/HALM/wiki/Structure-of-the-HAL-view) page.
