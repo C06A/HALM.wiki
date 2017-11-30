@@ -8,9 +8,11 @@ The top level "`hal`" element may have no parameters, single URL parameter, sing
 
 |parameter|default value|description|
 |:-------:|:------------|:----------|
-|URL      |URL mapped to the Controller|Can be any value described in [page](https://github.com/C06A/HALM/wiki/Different-forms-of-URLs) including empty string
+|URL      |URL from the request|Can be any value described in [URL page](https://github.com/C06A/HALM/wiki/Different-forms-of-URLs) including empty string
 |queryParams| -- |The query part of the URL
 |values     | -- |The values to include into the resulting document on the top level
+
+The values of `URL` and `queryParams` define the `self` `href` of the top level `_links`. The body of the resulting JSON will include content of parameter `values`, which should be a `Map<String, Object>`.
 
 ## Closure for the top level "`hal`" element
 
