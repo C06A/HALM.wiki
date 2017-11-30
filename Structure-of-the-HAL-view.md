@@ -18,7 +18,7 @@ The values of `URL` and `queryParams` define the `self` `href` of the top level 
 
 The closure may include any combination of follow:
 
-* [curie](https://github.com/C06A/HALM/wiki/Links-and-Templates)
+* [curie](https://github.com/C06A/HALM/wiki/Curie)
 * [link](https://github.com/C06A/HALM/wiki/Links-and-Templates)
 * [template](https://github.com/C06A/HALM/wiki/Links-and-Templates)
 * [embedded](https://github.com/C06A/HALM/wiki/Embedded)
