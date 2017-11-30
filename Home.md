@@ -10,10 +10,10 @@ HALM plug-in defines the DSL to create HAL view from any objects and allows to i
 
 Also the HALM code doesn't look like the HAL document it makes creation of the valid HAL document more easy:
 
-automatically creating self link using the actual URL, mapped to the Controller
-regardless of the order of the elements they are sorted and combined as required
-multiple links/templates/embeddeds with the same name automatically combined into collection of such objects
-special format of the URLs allows automatically use whatever servlet base URL to append relative path or leave it relative
+* automatically creating self link (absolute or relative to the servlet) using the actual URL of the request
+* all links/templates/embeddeds combined at the top of the JSON regardless of the order of the elements in the code
+* multiple links/templates/embeddeds with the same relation automatically combined into collection of such objects
+* special convention for the URLs allows automatically use whatever servlet base URL to append relative path or leave it relative
 
 ## Simple HAL document
 
@@ -29,7 +29,7 @@ It will result in follow document (nice printed):
 {
   "_links": {
     "self": {
-      "href": <complete_URL_mapped_to_the_Controller>,
+      "href": <complete_URL_from_the_request>,
       "type": "application/hal+json"
     }
   }
